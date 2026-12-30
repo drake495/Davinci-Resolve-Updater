@@ -13,8 +13,8 @@
 set -euo pipefail
 
 # Version info
-SCRIPT_VERSION="2026.10.1"
-RESOLVE_TESTED="21.1.2-1"
+SCRIPT_VERSION="2026.12.0"
+RESOLVE_TESTED="21.2.2-1"
 
 # Configuration
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -283,7 +283,7 @@ download_resolve() {
         return 1
     fi
 
-    log "Downloading ${zip_name} (~3GB)..."
+    log "Downloading ${zip_name} (~4.5GB)..."
 
     curl -L --progress-bar \
         -H "User-Agent: ${UA}" \

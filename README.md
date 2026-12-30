@@ -2,7 +2,7 @@
 
 Automated DaVinci Resolve updater for Arch Linux.
 
-**Script version:** 2026.10.1 | **Tested with DaVinci Resolve:** 21.1.2-1
+**Script version:** 2026.12.0 | **Tested with DaVinci Resolve:** 21.2.2-1
 
 Checks for new versions via Blackmagic's API, downloads the installer, fetches the latest PKGBUILD from the AUR, updates version numbers and checksums, and builds/installs the package — all in one command.
 
@@ -16,7 +16,7 @@ Watch the How-To Video! Click on the Thumbnail!
 1. Queries Blackmagic's API for the latest stable Linux version
 2. Compares against your currently installed version
 3. Installs all runtime dependencies, read live from the AUR package
-4. Downloads the ~3GB zip, submitting the web registration form for you with your saved info
+4. Downloads the ~4.5GB zip, submitting the web registration form for you with your saved info
 5. Fetches the latest `davinci-resolve` PKGBUILD from the AUR
 6. Patches `pkgver` if the AUR is behind the latest release
 7. Applies a defensive patch to the AUR `prepare()` step when it hardcodes a stale bundled library version (see Troubleshooting)
@@ -40,7 +40,7 @@ If a dependency install fails, the script will exit, and manual intervention to 
 
 The script reads the dependency list live from the AUR `davinci-resolve` package on every run, so it always matches the PKGBUILD being built. Packages in official repos are installed via `pacman`; any AUR-only package is installed via your AUR helper. When a package has multiple providers, the first option is selected automatically.
 
-As of Resolve 21.1.2-1, every dependency is in the official repos:
+As of Resolve 21.2.2-1, every dependency is in the official repos:
 
 | Package | Source |
 |---------|--------|
